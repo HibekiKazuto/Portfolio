@@ -1,0 +1,44 @@
+/* ============================================================
+   FILE: index.css
+   KAAM: Global styles — naya modern color scheme
+   Brand color: #00F5FF (cyan) + #7C3AED (violet) gradient
+   Background: #070711 (deep navy black)
+============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+:root {
+  --brand-cyan: #00F5FF;
+  --brand-violet: #7C3AED;
+  --bg-dark: #070711;
+  --text-muted: rgba(255, 255, 255, 0.4);
+}
+
+* { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Syne', sans-serif;
+  background-color: #070711;
+  color: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d0d1a; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#00F5FF, #7C3AED);
+  border-radius: 3px;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp { animation: fadeInUp 0.8s ease forwards; }
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }

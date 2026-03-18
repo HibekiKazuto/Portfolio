@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- ============================================================
+  FILE: index.html
+  PURPOSE: Vite ka HTML entry point — React app yahan mount hoti hai
+  #root div → ReactDOM.createRoot() yahan attach hota hai
+  /src/main.jsx → actual React app ka entry point
+============================================================ -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport → responsive design ke liye -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- favicon -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- Page title -->
+    <title>NexaForge Studio — Creative Dev Team</title>
+    <!-- SEO meta description -->
+    <meta name="description" content="NexaForge Studio — We craft high-converting digital experiences. Web design, development, and full-stack solutions." />
+  </head>
+  <body>
+    <!-- #root → React app yahan inject hoti hai (main.jsx se) -->
+    <div id="root"></div>
+    <!-- Vite React entry point -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
