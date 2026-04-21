@@ -2,8 +2,10 @@
 // FILE: App.jsx
 // KAAM: Root component — sabhi sections ek saath render karta hai
 // NAYA: Team section add kiya gaya hai
+// SPEED INSIGHTS: Vercel Speed Insights track karne ke liye add kiya
 // ============================================================
 
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -26,6 +28,7 @@ function App() {
       <Testimonials />
       <Contact />
       <Footer />
+      <SpeedInsights />
     </div>
   );
 }
